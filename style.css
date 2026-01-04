@@ -1,0 +1,104 @@
+/* Reset */
+body, h1, h2, p, a, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #a1c4fd, #c2e9fb); /* Gradient background */
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: #1976d2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+header nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+header nav a.active {
+    text-decoration: underline;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 40px 20px;
+}
+
+.quote-box {
+    background: white;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* QUOTE TEXT */
+#quote {
+    font-style: italic;
+    font-size: 18px;
+    margin: 20px 0;
+    color: #333;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #155a9c;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .quote-box {
+        width: 90%;
+    }
+    header h1 {
+        font-size: 22px;
+    }
+    button {
+        width: 100%;
+    }
+}
